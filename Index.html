@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trust Media</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+
+
+
+  <!-- Navbar Section -->
+  <section class="navbar-section">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-orange p-3">
+      <div class="container">
+
+
+        <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button> -->
+
+        <div class="d-lg-none  d-flex" style="border: none;">
+          <a class="navbar-brand fw-bold" href="#">Trust Media</a>
+          <form class="d-flex">
+            <div class="input-group">
+              <input type="search" class="form-control" placeholder="Search" aria-label="Search">
+              <button class="btn btn-light" type="submit">Search</button>
+            </div>
+          </form>
+        </div>
+
+
+        <a class="navbar-brand fw-bold d-none" href="#">Trust Media</a>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">Services</a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="#">Web Design</a></li>
+                <li><a class="dropdown-item" href="#">Digital Marketing</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="#">Contact Support</a></li>
+              </ul>
+            </li>
+          </ul>
+
+          <form class="d-flex">
+            <div class="input-group">
+              <input type="search" class="form-control" placeholder="Search" aria-label="Search">
+              <button class="btn btn-light" type="submit">Search</button>
+            </div>
+          </form>
+
+          <div class="user-profile d-flex align-items-center ms-3">
+            <a href="#" class="d-flex align-items-center text-decoration-none text-light m-2"
+              style="border-radius: 50px; border: 2px solid white; padding: 3px;">
+              <img src="./image/shop-now.png" alt="" style="width:30px;">
+            </a>
+            <a href="#" class="d-flex align-items-center text-decoration-none text-light m-2"
+              style="border-radius: 50px; border: 2px solid white; padding: 3px;">
+              <img src="./image/credit-card.png" alt="" style="width:30px;">
+            </a>
+            <a href="#" class="d-flex align-items-center text-decoration-none text-light">
+              <img src="./image/defult.png" alt="User Profile" class="defult-image me-2">
+              <span class="fw-semibold">S M Sumon</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </nav>
+  </section>
+  <!-- Navbar Section End -->
+
+
+  <!-- Product Carousel -->
+  <section class="product-slider py-5">
+    <div id="productCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1000"
+      data-bs-pause="hover">
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="container d-flex flex-column flex-lg-row align-items-center justify-content-between"
+            style="background-color: antiquewhite; padding: 20px; border-radius: 10px;">
+
+            <!-- Left: Image -->
+            <div class="col-lg-6 text-center">
+              <img src="./image/slide1.jfif" class="img-fluid rounded shadow products-img" alt="Product 1">
+            </div>
+
+            <!-- Right: Product Details -->
+            <div class="col-lg-5 mt-4 mt-lg-0">
+              <h2 class="fw-bold mb-3">4K Ultra HD Surgical Monitor</h2>
+              <p class="text-muted mb-3 d-none d-md-block">
+                Experience crystal-clear visuals and unmatched accuracy in every detail — designed for medical
+                precision.
+              </p>
+              <h4 class="text-warning fw-bold mb-3">$1,299.00</h4>
+              <div class="row">
+                <div class="col-12 col-lg-6 mb-2">
+                  <button class="btn btn-warning w-100 px-4 py-2 fw-semibold">Shop Now</button>
+                </div>
+                <div class="col-12 col-lg-6">
+                  <button class="btn btn-outline-dark w-100 px-4 py-2 fw-semibold">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="container d-flex flex-column flex-lg-row align-items-center justify-content-between"
+            style="background-color: antiquewhite; padding: 20px; border-radius: 10px;">
+            <div class="col-lg-6 text-center order-lg-2">
+              <img src="./image/slide2.jfif" class="img-fluid rounded shadow products-img" alt="Product 2">
+            </div>
+
+            <div class="col-lg-5 mt-4 mt-lg-0 order-lg-1">
+              <h2 class="fw-bold mb-3">Medical Grade Printer</h2>
+              <p class="text-muted mb-3 d-none d-md-block">
+                Fast, reliable, and built for professional medical imaging — compatible with DICOM and high-density
+                prints.
+              </p>
+              <h4 class="text-warning fw-bold mb-3">$850.00</h4>
+              <div class="row">
+                <div class="col-12 col-lg-6 mb-2">
+                  <button class="btn btn-warning w-100 px-4 py-2 fw-semibold">Shop Now</button>
+                </div>
+                <div class="col-12 col-lg-6">
+                  <button class="btn btn-outline-dark w-100 px-4 py-2 fw-semibold">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- Product Carousel End -->
+
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const carouselElement = document.getElementById('productCarousel');
+      const carousel = new bootstrap.Carousel(carouselElement, {
+        interval: 2000, // auto scroll every 1 second
+        ride: 'carousel',
+        pause: 'hover' // pause when mouse is on slide
+      });
+
+      // Optional: drag-to-slide feature
+      let isDragging = false;
+      let startX = 0;
+
+      carouselElement.addEventListener('mousedown', (e) => {
+        isDragging = true;
+        startX = e.clientX;
+      });
+
+      carouselElement.addEventListener('mouseup', (e) => {
+        if (!isDragging) return;
+        let endX = e.clientX;
+        let diff = endX - startX;
+
+        if (diff > 50) carousel.prev();
+        else if (diff < -50) carousel.next();
+
+        isDragging = false;
+      });
+
+      carouselElement.addEventListener('mouseleave', () => {
+        isDragging = false;
+      });
+    });
+  </script>
+
+
+
+  <!-- strat  product  -->
+  <div class="container py-4">
+    <div class="row g-3" style="background-color: antiquewhite; padding: 10px; border-radius: 10px;">
+      <div class="container ">
+        <div class="row g-4 align-items-center">
+          <!-- Section Title -->
+          <div class="col-lg-4 text-start wow fadeInLeft" data-wow-delay="0.1s">
+            <h1 class="fw-bold">Our Products</h1>
+          </div>
+
+          <!-- Product Tabs -->
+          <div class="col-lg-8 text-lg-end text-start wow fadeInRight" data-wow-delay="0.1s">
+            <ul class="nav nav-pills justify-content-start justify-content-lg-end flex-wrap" role="tablist">
+              <li class="nav-item mb-2">
+                <a class="nav-link active px-4 py-2 rounded-pill me-2 mb-2" data-bs-toggle="pill" role="tab">
+                  All Products
+                </a>
+              </li>
+              <li class="nav-item mb-2">
+                <a class="nav-link px-4 py-2 rounded-pill me-2 mb-2" data-bs-toggle="pill" role="tab">
+                  New Arrivals
+                </a>
+              </li>
+              <li class="nav-item mb-2">
+                <a class="nav-link px-4 py-2 rounded-pill me-2 mb-2" data-bs-toggle="pill" role="tab">
+                  Featured
+                </a>
+              </li>
+              <li class="nav-item mb-2">
+                <a class="nav-link px-4 py-2 rounded-pill me-2 mb-2" data-bs-toggle="pill" role="tab">
+                  Top Selling
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Example Product -->
+
+      <div class="col-6 col-md-6 col-lg-2 product-col">
+        <div class="product-card d-flex flex-column h-100">
+          <img src="./image/slide1.jfif" alt="Product 1" class="product-img">
+          <div class="p-3">
+            <h6 class="mb-2">Lorem ipsum dolor sit amet consectetur.</h6>
+            <div class="d-flex justify-content-center align-items-center gap-2">
+              <span class="text-success fw-bold fs-5">$50</span> <!-- Current price -->
+              <del class="text-danger">$60</del> <!-- Original price -->
+            </div>
+            <div class="d-flex flex-column  gap-2 mt-3">
+              <button class="btn btn-warning btn-sm flex-fill fw-semibold">Buy Now</button>
+              <button class="btn btn-outline-dark btn-sm flex-fill fw-semibold">Add to Cart</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-2 ">
+        <div class="product-card d-flex flex-column h-100">
+          <img src="./image/slide1.jfif" alt="Product 1" class="product-img">
+          <div class="p-3">
+            <h6 class="mb-2">Lorem ipsum dolor sit amet consectetur.</h6>
+            <div class="d-flex justify-content-center align-items-center gap-2">
+              <span class="text-success fw-bold fs-5">$50</span> <!-- Current price -->
+              <del class="text-danger">$60</del> <!-- Original price -->
+            </div>
+            <div class="d-flex flex-column gap-2 mt-3">
+              <button class="btn btn-warning btn-sm flex-fill fw-semibold">Buy Now</button>
+              <button class="btn btn-outline-dark btn-sm flex-fill fw-semibold">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-2 product-col">
+        <div class="product-card d-flex flex-column h-100">
+          <img src="./image/slide1.jfif" alt="Product 1" class="product-img">
+          <div class="p-3">
+            <h6 class="mb-2">Lorem ipsum dolor sit amet consectetur.</h6>
+            <div class="d-flex justify-content-center align-items-center gap-2">
+              <span class="text-success fw-bold fs-5">$50</span> <!-- Current price -->
+              <del class="text-danger">$60</del> <!-- Original price -->
+            </div>
+            <div class="d-flex flex-column  gap-2 mt-3">
+              <button class="btn btn-warning btn-sm flex-fill fw-semibold">Buy Now</button>
+              <button class="btn btn-outline-dark btn-sm flex-fill fw-semibold">Add to Cart</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-2 ">
+        <div class="product-card d-flex flex-column h-100">
+          <img src="./image/slide1.jfif" alt="Product 1" class="product-img">
+          <div class="p-3">
+            <h6 class="mb-2">Lorem ipsum dolor sit amet consectetur.</h6>
+            <div class="d-flex justify-content-center align-items-center gap-2">
+              <span class="text-success fw-bold fs-5">$50</span> <!-- Current price -->
+              <del class="text-danger">$60</del> <!-- Original price -->
+            </div>
+            <div class="d-flex flex-column gap-2 mt-3">
+              <button class="btn btn-warning btn-sm flex-fill fw-semibold">Buy Now</button>
+              <button class="btn btn-outline-dark btn-sm flex-fill fw-semibold">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-6 col-md-6 col-lg-2 product-col">
+        <div class="product-card d-flex flex-column h-100">
+          <img src="./image/slide1.jfif" alt="Product 1" class="product-img">
+          <div class="p-3">
+            <h6 class="mb-2">Lorem ipsum dolor sit amet consectetur.</h6>
+            <div class="d-flex justify-content-center align-items-center gap-2">
+              <span class="text-success fw-bold fs-5">$50</span> <!-- Current price -->
+              <del class="text-danger">$60</del> <!-- Original price -->
+            </div>
+            <div class="d-flex flex-column  gap-2 mt-3">
+              <button class="btn btn-warning btn-sm flex-fill fw-semibold">Buy Now</button>
+              <button class="btn btn-outline-dark btn-sm flex-fill fw-semibold">Add to Cart</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-2 ">
+        <div class="product-card d-flex flex-column h-100">
+          <img src="./image/slide1.jfif" alt="Product 1" class="product-img">
+          <div class="p-3">
+            <h6 class="mb-2">Lorem ipsum dolor sit amet consectetur.</h6>
+            <div class="d-flex justify-content-center align-items-center gap-2">
+              <span class="text-success fw-bold fs-5">$50</span> <!-- Current price -->
+              <del class="text-danger">$60</del> <!-- Original price -->
+            </div>
+            <div class="d-flex flex-column gap-2 mt-3">
+              <button class="btn btn-warning btn-sm flex-fill fw-semibold">Buy Now</button>
+              <button class="btn btn-outline-dark btn-sm flex-fill fw-semibold">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+      <div class="col-6 col-md-6 col-lg-2 product-col">
+        <div class="product-card d-flex flex-column h-100">
+          <img src="./image/slide1.jfif" alt="Product 1" class="product-img">
+          <div class="p-3">
+            <h6 class="mb-2">Lorem ipsum dolor sit amet consectetur.</h6>
+            <div class="d-flex justify-content-center align-items-center gap-2">
+              <span class="text-success fw-bold fs-5">$50</span> <!-- Current price -->
+              <del class="text-danger">$60</del> <!-- Original price -->
+            </div>
+            <div class="d-flex flex-column  gap-2 mt-3">
+              <button class="btn btn-warning btn-sm flex-fill fw-semibold">Buy Now</button>
+              <button class="btn btn-outline-dark btn-sm flex-fill fw-semibold">Add to Cart</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-2 ">
+        <div class="product-card d-flex flex-column h-100">
+          <img src="./image/slide1.jfif" alt="Product 1" class="product-img">
+          <div class="p-3">
+            <h6 class="mb-2">Lorem ipsum dolor sit amet consectetur.</h6>
+            <div class="d-flex justify-content-center align-items-center gap-2">
+              <span class="text-success fw-bold fs-5">$50</span> <!-- Current price -->
+              <del class="text-danger">$60</del> <!-- Original price -->
+            </div>
+            <div class="d-flex flex-column gap-2 mt-3">
+              <button class="btn btn-warning btn-sm flex-fill fw-semibold">Buy Now</button>
+              <button class="btn btn-outline-dark btn-sm flex-fill fw-semibold">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+      <div class="col-6 col-md-6 col-lg-2 product-col">
+        <div class="product-card d-flex flex-column h-100">
+          <img src="./image/slide1.jfif" alt="Product 1" class="product-img">
+          <div class="p-3">
+            <h6 class="mb-2">Lorem ipsum dolor sit amet consectetur.</h6>
+            <div class="d-flex justify-content-center align-items-center gap-2">
+              <span class="text-success fw-bold fs-5">$50</span> <!-- Current price -->
+              <del class="text-danger">$60</del> <!-- Original price -->
+            </div>
+            <div class="d-flex flex-column  gap-2 mt-3">
+              <button class="btn btn-warning btn-sm flex-fill fw-semibold">Buy Now</button>
+              <button class="btn btn-outline-dark btn-sm flex-fill fw-semibold">Add to Cart</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-2 ">
+        <div class="product-card d-flex flex-column h-100">
+          <img src="./image/slide1.jfif" alt="Product 1" class="product-img">
+          <div class="p-3">
+            <h6 class="mb-2">Lorem ipsum dolor sit amet consectetur.</h6>
+            <div class="d-flex justify-content-center align-items-center gap-2">
+              <span class="text-success fw-bold fs-5">$50</span> <!-- Current price -->
+              <del class="text-danger">$60</del> <!-- Original price -->
+            </div>
+            <div class="d-flex flex-column gap-2 mt-3">
+              <button class="btn btn-warning btn-sm flex-fill fw-semibold">Buy Now</button>
+              <button class="btn btn-outline-dark btn-sm flex-fill fw-semibold">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Repeat other products similarly -->
+    </div>
+  </div>
+  <!-- end product  -->
+
+
+  <!-- Mobile Bottom Navbar Start -->
+  <nav class="navbar navbar-dark bg-orange  navbar-expand d-lg-none fixed-bottom py-1">
+    <div class="container-fluid justify-content-around">
+      <a href="" class="nav-link text-center text-white p-1">
+        <i class="fas fa-home fa-lg"></i>
+        <div style="font-size: 10px;">Home</div>
+      </a>
+      <a href="" class="nav-link text-center text-white p-1">
+        <i class="fas fa-shopping-bag fa-lg"></i>
+        <div style="font-size: 10px;">Shop</div>
+      </a>
+      <a href="" class="nav-link text-center text-white p-1">
+        <i class="fas fa-envelope fa-lg"></i>
+        <div style="font-size: 10px;">Contact</div>
+      </a>
+      <a href="#" class="nav-link text-center text-white p-1">
+        <i class="fas fa-heart fa-lg"></i>
+        <div style="font-size: 10px;">Wishlist</div>
+      </a>
+
+      <a href="" class="nav-link text-center text-white p-1">
+        <i class="fas fa-user fa-lg text-white"></i>
+        <div style="font-size: 10px;">Account</div>
+      </a>
+    </div>
+  </nav>
+  <!-- Mobile Bottom Navbar End -->
+
+  <!-- Footer Section -->
+  <footer class="footer-section bg-orange text-light py-4 mt-5">
+    <div class="container">
+      <div class="row text-center text-md-start">
+
+        <!-- About -->
+        <div class="col-md-4 mb-3">
+          <h5 class="fw-bold">Trust Media</h5>
+          <p class="small">
+            Your trusted partner in Web Design, Digital Marketing, and Media Solutions.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-4 mb-3">
+          <h6 class="fw-bold">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">Home</a></li>
+            <li><a href="#" class="footer-link">About</a></li>
+            <li><a href="#" class="footer-link">Services</a></li>
+            <li><a href="#" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-4 mb-3">
+          <h6 class="fw-bold">Contact Us</h6>
+          <p class="small mb-1"><i class="bi bi-telephone-fill"></i> +880 1234 567890</p>
+          <p class="small mb-1"><i class="bi bi-envelope-fill"></i> info@trustmedia.com</p>
+          <p class="small"><i class="bi bi-geo-alt-fill"></i> Dhaka, Bangladesh</p>
+        </div>
+      </div>
+
+      <hr class="border-light">
+      <div class="text-center small">
+        &copy; 2025 <strong>Trust Media</strong>. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
